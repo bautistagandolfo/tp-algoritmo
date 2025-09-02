@@ -17,7 +17,7 @@ public class Personaje {
         nombre = n;
         vida = v;
         posX = x;
-        posY = posY;
+        posY = y;
     }
     
     public void mostrarDatos() {
